@@ -1,0 +1,10 @@
+xarm_position_tracker_api:
+  ros__parameters:
+    Kp: 1.0
+    q_w: 1.0
+    q_x: 0.0
+    q_y: 0.0
+    q_z: 0.0
+    target_y_flip: false
+    target_y_offset: -0.25
+    target_z_offset: -0.1
